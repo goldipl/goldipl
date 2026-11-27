@@ -17,7 +17,7 @@
 
 - 🥗 **[Bezglutenowa Karola](https://github.com/goldipl/foods-website)** — A website sharing gluten-free recipes and inspiration. *TypeScript · Next.js · React · Sass/SCSS*
 - 🛒 **[MACMA](https://github.com/goldipl/Macma)** — An e-commerce website with product listings, cart, user accounts, and offer pages. *PHP · Sass/SCSS · Bootstrap · jQuery · JavaScript*
-- 🏥 **[Fizjo Medical Center](https://github.com/goldipl/fizjo-medical-center)** — A modern Next.js website for a medical center. *TypeScript · Next.js*
+- 🏥 **[Fizjo Medical Center](https://github.com/goldipl/fizjo-medical-center)** — A modern Next.js website for a medical center. *TypeScript · Next.js · Tailwind CSS*
 - 🛍️ **[Dream E-commerce](https://github.com/goldipl/dream-e-commerce)** — A redesigned store for promotional products: an intuitive catalogue, advanced filters, product variants and a streamlined shopping experience. *Next.js · React · TypeScript · Sass/SCSS*
 - 🧱 **[Brickly Planner](https://github.com/goldipl/brickly-planner)** — Plan a house build or renovation with itemized cost estimates, a Gantt-style schedule, and a monthly spending plan. *Next.js · React · TypeScript · Tailwind CSS*
 - 📰 **[Editorial Dashboard](https://github.com/goldipl/mui-dashboard)** — A newsroom dashboard for managing articles, media libraries, editorial workflows, and multiple publications. *React 19 · TypeScript · MUI*
