@@ -1,6 +1,6 @@
 ## Welcome to my profile <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"></a>
 
-### Frontend AI Developer 🟣 Software Engineer 🟣 Software Developer
+### Frontend AI Developer 🔸 Software Engineer 🔸 Software Developer
 ### Master of Science in Engineering with two IT-related degrees
 
 - 🔭 I’m looking for a new job
